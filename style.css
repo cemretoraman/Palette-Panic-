@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "PixelOperator";
+  src: url("PixelOperator.ttf") format("truetype");
+}
+button {
+  font-family: "PixelOperator", monospace;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
